@@ -1,11 +1,8 @@
 
-
 // PROCUREMENT FORM ERROR SIMULATION - MULTIPLE FORMS
-
 
 // Import Chalk for styled terminal logs
 const chalk = require("chalk");
-
 
 // MULTIPLE PROCUREMENT FORMS
 
